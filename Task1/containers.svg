@@ -14,6 +14,11 @@
 <text x="327" y="800" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Партнёры   /   адаптеры для фармкомпаний и производителя электроники</text>
 <rect x="1200" y="169" width="395" height="848" rx="14" fill="#eff9f7" stroke="#87b8ac" stroke-width="1.8" stroke-dasharray="8 6"/>
 <text x="1222" y="200" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Отчётность   /   головной офис</text>
+<path d="M1224 243 H1280" fill="none" stroke="#365671" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1296" y="249" text-anchor="start" font-size="17" fill="#132d47">Синхронный вызов</text>
+<path d="M1224 283 H1280" fill="none" stroke="#365671" stroke-width="2.2" stroke-dasharray="9 5" marker-end="url(#arrow)"/>
+<text x="1296" y="289" text-anchor="start" font-size="17" fill="#132d47">Фоновая отправка сводок</text>
+<text x="1224" y="326" text-anchor="start" font-size="16" fill="#04695e">Напрямую по HTTPS, без ESB и брокера</text>
 <rect x="16" y="230" width="195" height="82" rx="10" fill="#e8eef5" stroke="#9aafbf" stroke-width="1.8"/>
 <text x="113.5" y="263" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Врач</text>
 <text x="113.5" y="290" text-anchor="middle" font-size="16" fill="#53677a">[Человек]</text>
@@ -52,7 +57,7 @@
 <rect x="338" y="839" width="280" height="127" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
 <text x="478.0" y="869" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Адаптеры партнёров</text>
 <text x="478.0" y="894" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнеры · Python]</text>
-<text x="478.0" y="924" text-anchor="middle" font-size="17" fill="white">Проверка формата,</text>
+<text x="478.0" y="924" text-anchor="middle" font-size="17" fill="white">ФЛК и перевод кодов,</text>
 <text x="478.0" y="946" text-anchor="middle" font-size="17" fill="white">расчёт объёмов поставок</text>
 <rect x="742" y="839" width="290" height="127" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
 <text x="887.0" y="869" text-anchor="middle" font-size="21" fill="white" font-weight="bold">БД поставок</text>
@@ -62,8 +67,8 @@
 <rect x="1222" y="361" width="350" height="123" rx="10" fill="#04695e" stroke="none" stroke-width="1.8"/>
 <text x="1397.0" y="391" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Приём сводок</text>
 <text x="1397.0" y="416" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнер · Python]</text>
-<text x="1397.0" y="446" text-anchor="middle" font-size="17" fill="white">Проверяет версию и поля,</text>
-<text x="1397.0" y="468" text-anchor="middle" font-size="17" fill="white">заменяет итог за период</text>
+<text x="1397.0" y="446" text-anchor="middle" font-size="17" fill="white">Проверяет поля и версию,</text>
+<text x="1397.0" y="468" text-anchor="middle" font-size="17" fill="white">подтверждает запись итога</text>
 <rect x="1222" y="589" width="350" height="123" rx="10" fill="#04695e" stroke="none" stroke-width="1.8"/>
 <text x="1397.0" y="619" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Витрины</text>
 <text x="1397.0" y="644" text-anchor="middle" font-size="15" fill="#daf0ff">[БД · ClickHouse]</text>
@@ -82,27 +87,28 @@
 <text x="680" y="299" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
 <path d="M475 325 L475 365" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
 <text x="542" y="351" text-anchor="middle" font-size="16" fill="#365671">SQL</text>
-<path d="M618 416 L742 416" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M618 416 L742 416" marker-start="url(#arrow)" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <text x="680" y="397" text-anchor="middle" font-size="16" fill="#365671">Итоги · SQL</text>
-<path d="M1032 417 L1222 417" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<text x="1127" y="386" text-anchor="middle" font-size="16" fill="#365671">Начисления</text>
+<text x="680" y="445" text-anchor="middle" font-size="16" fill="#365671">Отметка</text>
+<path d="M1032 417 L1222 417" stroke-dasharray="9 5" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1127" y="386" text-anchor="middle" font-size="16" fill="#365671">Итоги счетов</text>
 <text x="1127" y="406" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
 <path d="M338 310 L318 310 L318 650 L338 650" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
 <text x="149" y="472" text-anchor="middle" font-size="16" fill="#365671">Номер и дата счёта, сумма,</text>
 <text x="149" y="492" text-anchor="middle" font-size="16" fill="#365671">коды филиала и направления,</text>
 <text x="149" y="512" text-anchor="middle" font-size="16" fill="#365671">ID операции →</text>
 <text x="149" y="532" text-anchor="middle" font-size="16" fill="#365671">← Статус оплаты</text>
-<text x="149" y="552" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
+<text x="149" y="552" text-anchor="middle" font-size="16" fill="#365671">HTTPS · синхронно</text>
 <path d="M618 650 L742 650" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
 <text x="680" y="636" text-anchor="middle" font-size="16" fill="#365671">SQL</text>
-<path d="M590 586 L590 565 L1150 565 L1150 455 L1222 455" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<text x="1131" y="595" text-anchor="middle" font-size="16" fill="#365671">Платежи</text>
+<path d="M590 586 L590 565 L1150 565 L1150 455 L1222 455" stroke-dasharray="9 5" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1131" y="595" text-anchor="middle" font-size="16" fill="#365671">Оплаты</text>
 <text x="1131" y="615" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
 <path d="M211 903 L338 903" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <text x="246" y="889" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
 <path d="M618 903 L742 903" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
 <text x="680" y="888" text-anchor="middle" font-size="16" fill="#365671">SQL</text>
-<path d="M590 839 L590 818 L1181 818 L1181 477 L1222 477" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M590 839 L590 818 L1181 818 L1181 477 L1222 477" stroke-dasharray="9 5" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <text x="1110" y="849" text-anchor="middle" font-size="16" fill="#365671">Поставки</text>
 <text x="1110" y="869" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
 <path d="M1397 484 L1397 589" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
