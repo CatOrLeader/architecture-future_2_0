@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="1220" viewBox="0 0 1660 1220" font-family="Arial, Helvetica, sans-serif">
+<title>Контейнеры и границы доступа</title>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10.5" refY="6" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#365671"/></marker></defs>
+<rect x="0" y="0" width="1660" height="1220" rx="0" fill="#fff" stroke="none" stroke-width="1.8"/>
+<text x="40" y="40" text-anchor="start" font-size="16" fill="#04695e" font-weight="bold">БУДУЩЕЕ 2.0     /     C4     /     УРОВЕНЬ 2     /     ЧЕРЕЗ ГОД</text>
+<text x="40" y="83" text-anchor="start" font-size="34" fill="#132d47" font-weight="bold">Контейнеры и границы доступа</text>
+<rect x="280" y="116" width="1340" height="940" rx="14" fill="#fff" stroke="#668298" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="302" y="147" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Система «Будущее 2.0»    /    отдельная облачная среда для каждого домена</text>
+<rect x="305" y="169" width="760" height="325" rx="14" fill="#f3f8fc" stroke="#a2bbcc" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="327" y="200" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Клиники и ИИ   /   клинические данные остаются здесь</text>
+<rect x="305" y="518" width="760" height="227" rx="14" fill="#f3f8fc" stroke="#a2bbcc" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="327" y="549" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Финтех   /   банк выпускает сервисы отдельно от клиник</text>
+<rect x="305" y="769" width="760" height="248" rx="14" fill="#f3f8fc" stroke="#a2bbcc" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="327" y="800" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Партнёры   /   адаптеры для фармкомпаний и производителя электроники</text>
+<rect x="1200" y="169" width="395" height="848" rx="14" fill="#eff9f7" stroke="#87b8ac" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="1222" y="200" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Отчётность   /   головной офис</text>
+<path d="M1224 243 H1280" fill="none" stroke="#365671" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1296" y="249" text-anchor="start" font-size="17" fill="#132d47">Синхронный вызов</text>
+<path d="M1224 283 H1280" fill="none" stroke="#365671" stroke-width="2.2" stroke-dasharray="9 5" marker-end="url(#arrow)"/>
+<text x="1296" y="289" text-anchor="start" font-size="17" fill="#132d47">Фоновая отправка сводок</text>
+<text x="1224" y="326" text-anchor="start" font-size="16" fill="#04695e">Напрямую по HTTPS, без ESB и брокера</text>
+<rect x="16" y="230" width="195" height="82" rx="10" fill="#e8eef5" stroke="#9aafbf" stroke-width="1.8"/>
+<text x="113.5" y="263" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Врач</text>
+<text x="113.5" y="290" text-anchor="middle" font-size="16" fill="#53677a">[Человек]</text>
+<rect x="16" y="862" width="195" height="82" rx="10" fill="#e8eef5" stroke="#9aafbf" stroke-width="1.8"/>
+<text x="113.5" y="895" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Поставщики</text>
+<text x="113.5" y="922" text-anchor="middle" font-size="16" fill="#53677a">[Внешние системы]</text>
+<rect x="1280" y="1084" width="235" height="82" rx="10" fill="#e8eef5" stroke="#9aafbf" stroke-width="1.8"/>
+<text x="1397.5" y="1117" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Сотрудник</text>
+<text x="1397.5" y="1144" text-anchor="middle" font-size="16" fill="#53677a">[Человек]</text>
+<rect x="338" y="220" width="280" height="105" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="478.0" y="250" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Система клиники</text>
+<text x="478.0" y="275" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнер · Java]</text>
+<text x="478.0" y="305" text-anchor="middle" font-size="17" fill="white">Приёмы, счета, доступ</text>
+<rect x="742" y="220" width="290" height="105" rx="10" fill="#574694" stroke="none" stroke-width="1.8"/>
+<text x="887.0" y="250" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Сервис ИИ</text>
+<text x="887.0" y="275" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнер · Python]</text>
+<text x="887.0" y="305" text-anchor="middle" font-size="17" fill="white">Анализ по запросу врача</text>
+<rect x="338" y="365" width="280" height="108" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="478.0" y="395" text-anchor="middle" font-size="21" fill="white" font-weight="bold">БД клиники</text>
+<text x="478.0" y="420" text-anchor="middle" font-size="15" fill="#daf0ff">[БД · PostgreSQL]</text>
+<text x="478.0" y="450" text-anchor="middle" font-size="17" fill="white">Карты, исследования, счета</text>
+<rect x="742" y="365" width="290" height="108" rx="10" fill="#04695e" stroke="none" stroke-width="1.8"/>
+<text x="887.0" y="395" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Выгрузка клиники</text>
+<text x="887.0" y="420" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнер · Python]</text>
+<text x="887.0" y="450" text-anchor="middle" font-size="17" fill="white">Только итоги по счетам</text>
+<rect x="338" y="586" width="280" height="120" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="478.0" y="616" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Платежи и кредиты</text>
+<text x="478.0" y="641" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнер · Go, Java]</text>
+<text x="478.0" y="671" text-anchor="middle" font-size="17" fill="white">Оплата счёта, возврат,</text>
+<text x="478.0" y="693" text-anchor="middle" font-size="17" fill="white">расчёт итогов за день</text>
+<rect x="742" y="586" width="290" height="120" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="887.0" y="616" text-anchor="middle" font-size="21" fill="white" font-weight="bold">БД банка</text>
+<text x="887.0" y="641" text-anchor="middle" font-size="15" fill="#daf0ff">[БД · PostgreSQL]</text>
+<text x="887.0" y="671" text-anchor="middle" font-size="17" fill="white">Счета, проводки,</text>
+<text x="887.0" y="693" text-anchor="middle" font-size="17" fill="white">статусы платежей</text>
+<rect x="338" y="839" width="280" height="127" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="478.0" y="869" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Адаптеры партнёров</text>
+<text x="478.0" y="894" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнеры · Python]</text>
+<text x="478.0" y="924" text-anchor="middle" font-size="17" fill="white">ФЛК и перевод кодов,</text>
+<text x="478.0" y="946" text-anchor="middle" font-size="17" fill="white">расчёт объёмов поставок</text>
+<rect x="742" y="839" width="290" height="127" rx="10" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="887.0" y="869" text-anchor="middle" font-size="21" fill="white" font-weight="bold">БД поставок</text>
+<text x="887.0" y="894" text-anchor="middle" font-size="15" fill="#daf0ff">[БД · PostgreSQL]</text>
+<text x="887.0" y="924" text-anchor="middle" font-size="17" fill="white">Партии лекарств,</text>
+<text x="887.0" y="946" text-anchor="middle" font-size="17" fill="white">поставки оборудования</text>
+<rect x="1222" y="361" width="350" height="123" rx="10" fill="#04695e" stroke="none" stroke-width="1.8"/>
+<text x="1397.0" y="391" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Приём сводок</text>
+<text x="1397.0" y="416" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнер · Python]</text>
+<text x="1397.0" y="446" text-anchor="middle" font-size="17" fill="white">Проверяет поля и версию,</text>
+<text x="1397.0" y="468" text-anchor="middle" font-size="17" fill="white">подтверждает запись итога</text>
+<rect x="1222" y="589" width="350" height="123" rx="10" fill="#04695e" stroke="none" stroke-width="1.8"/>
+<text x="1397.0" y="619" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Витрины</text>
+<text x="1397.0" y="644" text-anchor="middle" font-size="15" fill="#daf0ff">[БД · ClickHouse]</text>
+<text x="1397.0" y="674" text-anchor="middle" font-size="17" fill="white">Общие и доменные срезы,</text>
+<text x="1397.0" y="696" text-anchor="middle" font-size="17" fill="white">например по поставщику</text>
+<rect x="1222" y="843" width="350" height="123" rx="10" fill="#04695e" stroke="none" stroke-width="1.8"/>
+<text x="1397.0" y="873" text-anchor="middle" font-size="21" fill="white" font-weight="bold">Портал отчётности</text>
+<text x="1397.0" y="898" text-anchor="middle" font-size="15" fill="#daf0ff">[Контейнер · Power BI]</text>
+<text x="1397.0" y="928" text-anchor="middle" font-size="17" fill="white">Готовые отчёты, конструктор,</text>
+<text x="1397.0" y="950" text-anchor="middle" font-size="17" fill="white">роли и фильтры строк</text>
+<path d="M211 270 L338 270" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="246" y="257" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
+<path d="M618 270 L742 270" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="680" y="236" text-anchor="middle" font-size="16" fill="#365671">Снимок,</text>
+<text x="680" y="256" text-anchor="middle" font-size="16" fill="#365671">ответ</text>
+<text x="680" y="299" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
+<path d="M475 325 L475 365" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="542" y="351" text-anchor="middle" font-size="16" fill="#365671">SQL</text>
+<path d="M618 416 L742 416" marker-start="url(#arrow)" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="680" y="397" text-anchor="middle" font-size="16" fill="#365671">Итоги · SQL</text>
+<text x="680" y="445" text-anchor="middle" font-size="16" fill="#365671">Отметка</text>
+<path d="M1032 417 L1222 417" stroke-dasharray="9 5" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1127" y="386" text-anchor="middle" font-size="16" fill="#365671">Итоги счетов</text>
+<text x="1127" y="406" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
+<path d="M338 310 L318 310 L318 650 L338 650" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="149" y="472" text-anchor="middle" font-size="16" fill="#365671">Номер и дата счёта, сумма,</text>
+<text x="149" y="492" text-anchor="middle" font-size="16" fill="#365671">коды филиала и направления,</text>
+<text x="149" y="512" text-anchor="middle" font-size="16" fill="#365671">ID операции →</text>
+<text x="149" y="532" text-anchor="middle" font-size="16" fill="#365671">← Статус оплаты</text>
+<text x="149" y="552" text-anchor="middle" font-size="16" fill="#365671">HTTPS · синхронно</text>
+<path d="M618 650 L742 650" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="680" y="636" text-anchor="middle" font-size="16" fill="#365671">SQL</text>
+<path d="M590 586 L590 565 L1150 565 L1150 455 L1222 455" stroke-dasharray="9 5" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1131" y="595" text-anchor="middle" font-size="16" fill="#365671">Оплаты</text>
+<text x="1131" y="615" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
+<path d="M211 903 L338 903" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="246" y="889" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
+<path d="M618 903 L742 903" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="680" y="888" text-anchor="middle" font-size="16" fill="#365671">SQL</text>
+<path d="M590 839 L590 818 L1181 818 L1181 477 L1222 477" stroke-dasharray="9 5" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1110" y="849" text-anchor="middle" font-size="16" fill="#365671">Поставки</text>
+<text x="1110" y="869" text-anchor="middle" font-size="16" fill="#365671">HTTPS</text>
+<path d="M1397 484 L1397 589" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1484" y="538" text-anchor="middle" font-size="16" fill="#365671">Запись · SQL</text>
+<path d="M1397 843 L1397 712" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1492" y="771" text-anchor="middle" font-size="16" fill="#365671">Чтение · SQL</text>
+<path d="M1397 1084 L1397 966" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1488" y="1044" text-anchor="middle" font-size="16" fill="#365671">Срез · HTTPS</text>
+<text x="40" y="1113" text-anchor="start" font-size="20" fill="#132d47" font-weight="bold">Портал читает готовые итоги. Доступ к исходным БД у него отсутствует.</text>
+<text x="40" y="1153" text-anchor="start" font-size="18" fill="#53677a">Сервис ИИ возвращает результат врачу. Карты, истории болезни и результаты исследований</text>
+<text x="40" y="1180" text-anchor="start" font-size="18" fill="#53677a">исключены из аналитики. Новый партнёр подключается по контракту без доработки DWH.</text>
+</svg>

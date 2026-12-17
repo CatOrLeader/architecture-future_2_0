@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1610" height="1240" viewBox="0 0 1610 1240" font-family="Arial, Helvetica, sans-serif">
+<title>Какие данные передают домены</title>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10.5" refY="6" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#365671"/></marker></defs>
+<rect x="0" y="0" width="1610" height="1240" rx="0" fill="#fff" stroke="none" stroke-width="1.8"/>
+<text x="40" y="40" text-anchor="start" font-size="16" fill="#04695e" font-weight="bold">БУДУЩЕЕ 2.0     /     DFD     /     УРОВЕНЬ 1</text>
+<text x="40" y="83" text-anchor="start" font-size="34" fill="#132d47" font-weight="bold">Какие данные передают домены</text>
+<rect x="25" y="114" width="1560" height="356" rx="14" fill="#f3f8fc" stroke="#a2bbcc" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="47" y="145" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Лечение   /   клиника и медицинский ИИ</text>
+<rect x="55" y="202" width="206" height="74" rx="0" fill="#edf2f7" stroke="#71899f" stroke-width="1.8"/>
+<text x="158.0" y="246" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Врач</text>
+<rect x="490" y="189" width="330" height="100" rx="29" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="655.0" y="228" text-anchor="middle" font-size="21" fill="#fff" font-weight="bold">1. Приём пациента</text>
+<text x="655.0" y="259" text-anchor="middle" font-size="17" fill="#fff">Клиника</text>
+<rect x="1190" y="189" width="350" height="100" rx="29" fill="#574694" stroke="none" stroke-width="1.8"/>
+<text x="1365.0" y="228" text-anchor="middle" font-size="21" fill="#fff" font-weight="bold">2. Анализ снимка</text>
+<text x="1365.0" y="259" text-anchor="middle" font-size="17" fill="#fff">Медицинский ИИ</text>
+<path d="M490 355 h330" stroke="#04695e" stroke-width="3"/>
+<path d="M490 435 h330" stroke="#04695e" stroke-width="3"/>
+<text x="655.0" y="387" text-anchor="middle" font-size="20" fill="#04695e" font-weight="bold">D1. БД клиники</text>
+<text x="655.0" y="414" text-anchor="middle" font-size="16" fill="#132d47">Медкарты, исследования, счета</text>
+<path d="M261 221 L490 221" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="375" y="208" text-anchor="middle" font-size="16" fill="#365671">Снимок, назначение</text>
+<path d="M490 262 L261 262" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="374" y="254" text-anchor="middle" font-size="16" fill="#365671">Ответ модели</text>
+<path d="M820 212 L1190 212" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1005" y="197" text-anchor="middle" font-size="16" fill="#365671">Код запроса и снимок без ФИО</text>
+<path d="M1190 268 L820 268" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1005" y="296" text-anchor="middle" font-size="16" fill="#365671">Код запроса и результат анализа</text>
+<path d="M560 289 L560 355" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="459" y="329" text-anchor="middle" font-size="16" fill="#365671">Запись, счёт</text>
+<path d="M753 355 L753 289" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="857" y="326" text-anchor="middle" font-size="16" fill="#365671">Данные приёма</text>
+<text x="1190" y="365" text-anchor="start" font-size="19" fill="#574694" font-weight="bold">Только для врача</text>
+<text x="1190" y="395" text-anchor="start" font-size="17" fill="#53677a">Результат остаётся в карте пациента.</text>
+<text x="1190" y="420" text-anchor="start" font-size="17" fill="#53677a">Потока в отчётность нет.</text>
+<rect x="55" y="545" width="310" height="100" rx="29" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="210.0" y="584" text-anchor="middle" font-size="21" fill="#fff" font-weight="bold">3. Обработка оплаты</text>
+<text x="210.0" y="615" text-anchor="middle" font-size="17" fill="#fff">Финтех</text>
+<path d="M490 275 L310 275 L310 545" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="164" y="398" text-anchor="middle" font-size="16" fill="#365671">Номер и дата счёта, сумма,</text>
+<text x="164" y="418" text-anchor="middle" font-size="16" fill="#365671">коды филиала и направления,</text>
+<text x="164" y="438" text-anchor="middle" font-size="16" fill="#365671">ID операции</text>
+<path d="M333 545 L333 302 L516 302 L516 289" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="181" y="509" text-anchor="middle" font-size="16" fill="#365671">ID и статус операции</text>
+<path d="M55 739 h310" stroke="#04695e" stroke-width="3"/>
+<path d="M55 819 h310" stroke="#04695e" stroke-width="3"/>
+<text x="210.0" y="771" text-anchor="middle" font-size="20" fill="#04695e" font-weight="bold">D2. БД банка</text>
+<text x="210.0" y="798" text-anchor="middle" font-size="16" fill="#132d47">Проводки и статусы</text>
+<path d="M135 645 L135 739" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="80" y="693" text-anchor="middle" font-size="16" fill="#365671">Проводка</text>
+<path d="M275 739 L275 645" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="354" y="693" text-anchor="middle" font-size="16" fill="#365671">Статус, суммы</text>
+<rect x="490" y="545" width="330" height="100" rx="29" fill="#04695e" stroke="none" stroke-width="1.8"/>
+<text x="655.0" y="584" text-anchor="middle" font-size="21" fill="#fff" font-weight="bold">4. Сводка по счетам</text>
+<text x="655.0" y="615" text-anchor="middle" font-size="17" fill="#fff">Клиника</text>
+<path d="M655 435 L655 545" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="770" y="508" text-anchor="middle" font-size="16" fill="#365671">Итоги по счетам</text>
+<rect x="910" y="535" width="222" height="74" rx="0" fill="#edf2f7" stroke="#71899f" stroke-width="1.8"/>
+<text x="1021.0" y="579" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Фармкомпания</text>
+<rect x="900" y="692" width="224" height="74" rx="0" fill="#edf2f7" stroke="#71899f" stroke-width="1.8"/>
+<text x="1012.0" y="736" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Завод электроники</text>
+<rect x="1205" y="595" width="340" height="100" rx="29" fill="#17528a" stroke="none" stroke-width="1.8"/>
+<text x="1375.0" y="634" text-anchor="middle" font-size="21" fill="#fff" font-weight="bold">5. Учёт поставок</text>
+<text x="1375.0" y="665" text-anchor="middle" font-size="17" fill="#fff">Адаптеры партнёров</text>
+<path d="M1132 566 L1375 566 L1375 595" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1285" y="550" text-anchor="middle" font-size="16" fill="#365671">Партии лекарств</text>
+<path d="M1124 729 L1233 729 L1233 695" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1201" y="758" text-anchor="middle" font-size="16" fill="#365671">Поставка</text>
+<path d="M1220 815 h320" stroke="#04695e" stroke-width="3"/>
+<path d="M1220 895 h320" stroke="#04695e" stroke-width="3"/>
+<text x="1380.0" y="847" text-anchor="middle" font-size="20" fill="#04695e" font-weight="bold">D3. БД поставок</text>
+<text x="1380.0" y="874" text-anchor="middle" font-size="16" fill="#132d47">Партии и оборудование</text>
+<path d="M1490 695 L1490 815" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1533" y="759" text-anchor="middle" font-size="16" fill="#365671">Партия</text>
+<path d="M1370 815 L1370 695" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1420" y="781" text-anchor="middle" font-size="16" fill="#365671">Объём</text>
+<rect x="25" y="936" width="1560" height="265" rx="14" fill="#eff9f7" stroke="#87b8ac" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="47" y="967" text-anchor="start" font-size="18" fill="#132d47" font-weight="bold">Отчётность   /   только сводные показатели</text>
+<rect x="480" y="982" width="350" height="100" rx="29" fill="#04695e" stroke="none" stroke-width="1.8"/>
+<text x="655.0" y="1021" text-anchor="middle" font-size="21" fill="#fff" font-weight="bold">6. Приём сводок</text>
+<text x="655.0" y="1052" text-anchor="middle" font-size="17" fill="#fff">Проверка полей и версии</text>
+<path d="M365 600 L441 600 L441 1035 L480 1035" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="314" y="881" text-anchor="middle" font-size="16" fill="#365671">Оплаты и возвраты</text>
+<path d="M655 645 L655 982" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="735" y="870" text-anchor="middle" font-size="16" fill="#365671">Начисления</text>
+<path d="M1205 641 L1166 641 L1166 669 L885 669 L885 1035 L830 1035" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1040" y="851" text-anchor="middle" font-size="16" fill="#365671">Объёмы по поставщику</text>
+<text x="1040" y="871" text-anchor="middle" font-size="16" fill="#365671">и категории товара</text>
+<path d="M480 1110 h350" stroke="#04695e" stroke-width="3"/>
+<path d="M480 1190 h350" stroke="#04695e" stroke-width="3"/>
+<text x="655.0" y="1142" text-anchor="middle" font-size="20" fill="#04695e" font-weight="bold">D4. Витрины</text>
+<text x="655.0" y="1169" text-anchor="middle" font-size="16" fill="#132d47">Общие и доменные срезы</text>
+<path d="M655 1082 L655 1110" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="744" y="1102" text-anchor="middle" font-size="16" fill="#365671">Сводки</text>
+<rect x="994" y="1000" width="246" height="100" rx="29" fill="#04695e" stroke="none" stroke-width="1.8"/>
+<text x="1117.0" y="1039" text-anchor="middle" font-size="21" fill="#fff" font-weight="bold">7. Отчёт</text>
+<text x="1117.0" y="1070" text-anchor="middle" font-size="17" fill="#fff">Портал Power BI</text>
+<path d="M830 1150 L1117 1150 L1117 1100" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="961" y="1136" text-anchor="middle" font-size="16" fill="#365671">Данные витрины</text>
+<rect x="1380" y="1013" width="180" height="74" rx="0" fill="#edf2f7" stroke="#71899f" stroke-width="1.8"/>
+<text x="1470.0" y="1057" text-anchor="middle" font-size="20" fill="#132d47" font-weight="bold">Сотрудник</text>
+<path d="M1380 1025 L1240 1025" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1310" y="1012" text-anchor="middle" font-size="16" fill="#365671">Срез, фильтры</text>
+<path d="M1240 1074 L1380 1074" fill="none" stroke="#365671" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1310" y="1104" text-anchor="middle" font-size="16" fill="#365671">Отчёт</text>
+</svg>
