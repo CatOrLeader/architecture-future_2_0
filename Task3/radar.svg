@@ -80,8 +80,8 @@
 <text x="272" y="756" text-anchor="middle" font-size="17" fill="white" font-weight="bold">11</text>
 <circle cx="844" cy="655" r="18" fill="#90530f"/>
 <text x="844" y="661" text-anchor="middle" font-size="17" fill="white" font-weight="bold">11</text>
-<text x="876" y="661" text-anchor="start" font-size="17" fill="#132d47" font-weight="bold">Apache Camel*</text>
-<text x="1064" y="661" text-anchor="start" font-size="17" fill="#53677a">Передача платежей до перехода банка на API.</text>
+<text x="876" y="661" text-anchor="start" font-size="17" fill="#132d47" font-weight="bold">Apache Camel (ESB)*</text>
+<text x="1064" y="661" text-anchor="start" font-size="17" fill="#53677a">Переносим платежи и сводки, затем отключаем ESB.</text>
 <circle cx="148" cy="634" r="18" fill="#90530f"/>
 <text x="148" y="640" text-anchor="middle" font-size="17" fill="white" font-weight="bold">12</text>
 <circle cx="844" cy="694" r="18" fill="#90530f"/>
